@@ -77,13 +77,13 @@ Complete project documentation is available in the `/documents` folder, includin
 
 ## Development Team
 
-### PhiQuest Team - Rochester Institute of Technology
+### PhiQuest Team - University of South Florida
 
 - AJ Barea
 - Allen Cheng  
 - Ethan Wuitschick
 
-#### Software Engineering Senior Project (2022)
+#### Computer Engineering Capstone Project (2022)
 
 ---
 
